@@ -68,11 +68,11 @@
         "start": "node lib/main/ntest.js"
     },
     "devDependencies": {
-        "@kayahr/cspell": "10.0.1-bundle.2",
+        "@kayahr/cspell": "10.7.0-bundle.1",
         "@kayahr/npm-utils": "1.1.2",
-        "@kayahr/oxlint-config": "1.40.0",
-        "@kayahr/ts-json-schema-generator": "2.9.0-bundle.2",
-        "@types/node": "26.2.0",
+        "@kayahr/oxlint-config": "1.41.0",
+        "@kayahr/ts-json-schema-generator": "2.10.0-bundle.1",
+        "@types/node": "26.6.11",
         "typescript": "7.0.2"
     }
 }
