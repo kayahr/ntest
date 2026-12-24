@@ -73,6 +73,6 @@
         "@kayahr/oxlint-config": "1.41.0",
         "@kayahr/ts-json-schema-generator": "2.10.0-bundle.1",
         "@types/node": "26.6.11",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
     }
 }
